@@ -1,0 +1,1793 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07111F">
+
+<title>Dipak Prajapati | Robotics & Innovation</title>
+<meta name="description" content="Explore Dipak Prajapati's robotics projects, engineering journey and innovations.">
+
+<style>
+:root {
+  --bg: #07111F;
+  --bg2: #0D1928;
+  --card: #182433;
+  --card2: #303B4A;
+  --text: #F4F6FA;
+  --muted: #AAB7C8;
+  --silver: #DCE4EE;
+  --border: #526174;
+  --blue: #168BFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+section {
+  padding: 85px 0;
+  scroll-margin-top: 80px;
+}
+
+.section-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.2;
+  margin-bottom: 12px;
+  letter-spacing: -1px;
+}
+
+.section-title span,
+.highlight {
+  color: var(--silver);
+}
+
+.section-subtitle {
+  color: var(--muted);
+  margin-bottom: 35px;
+}
+
+.card {
+  background: linear-gradient(145deg, var(--card), #101C2B);
+  border: 1px solid rgba(220,228,238,.16);
+  border-radius: 16px;
+  padding: 25px;
+  transition: .3s;
+  box-shadow: 0 15px 40px rgba(0,0,0,.2);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--silver);
+}
+
+.tag {
+  display: inline-block;
+  padding: 5px 12px;
+  margin: 4px 3px 4px 0;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  color: var(--silver);
+  font-size: .8rem;
+  background: rgba(255,255,255,.03);
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+  border: 1px solid var(--silver);
+  transition: .25s;
+}
+
+.btn-primary {
+  background: var(--silver);
+  color: var(--bg);
+}
+
+.btn-outline {
+  color: var(--text);
+  background: transparent;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(220,228,238,.15);
+}
+
+/* NAVBAR */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(7,17,31,.94);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(220,228,238,.15);
+}
+
+.navbar {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: var(--silver);
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.menu-btn {
+  display: none;
+  background: transparent;
+  color: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 7px 12px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at 80% 20%, rgba(22,139,255,.14), transparent 40%),
+    linear-gradient(140deg, #07111F, #101E30);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 45px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  color: var(--silver);
+  letter-spacing: 3px;
+  font-size: .82rem;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(2.7rem, 6vw, 5rem);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin-bottom: 22px;
+}
+
+.hero-description {
+  color: var(--muted);
+  font-size: 1.05rem;
+  max-width: 600px;
+  margin-bottom: 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* PROFILE PHOTO */
+
+.profile-card {
+  width: 100%;
+  max-width: 460px;
+  margin: auto;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: linear-gradient(145deg, #303B4A, #182433);
+  box-shadow: 0 20px 60px rgba(0,0,0,.4);
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 15px;
+  background: #000000;
+  border: 1px solid var(--border);
+}
+
+.profile-caption {
+  text-align: center;
+  color: var(--silver);
+  font-weight: bold;
+  padding: 13px 5px 5px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.about-text p {
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+.info-card h3 {
+  color: var(--silver);
+  margin-bottom: 12px;
+}
+
+.info-card p {
+  color: var(--muted);
+  margin: 7px 0;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.stat {
+  text-align: center;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 20px 8px;
+}
+
+.stat h3 {
+  color: var(--silver);
+  font-size: 1.8rem;
+}
+
+.stat p {
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+/* ROBOFEST */
+
+.robofest {
+  background: var(--bg2);
+  border-top: 1px solid rgba(220,228,238,.1);
+  border-bottom: 1px solid rgba(220,228,238,.1);
+}
+
+.featured-card {
+  background: linear-gradient(140deg, #253448, #111E2D);
+  border-color: rgba(220,228,238,.4);
+}
+
+.featured-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+}
+
+.featured-card p {
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+.challenge-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.challenge {
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--muted);
+  background: rgba(255,255,255,.025);
+}
+
+.challenge strong {
+  color: white;
+}
+
+/* PROJECTS */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+
+.project-number {
+  color: var(--silver);
+  font-size: .8rem;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.project-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+
+.skill-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 22px;
+  border-radius: 14px;
+}
+
+.skill-card h3 {
+  color: var(--silver);
+  margin-bottom: 9px;
+}
+
+.skill-card p {
+  color: var(--muted);
+  font-size: .92rem;
+}
+
+/* JOURNEY */
+
+.timeline {
+  border-left: 2px solid var(--border);
+  margin-left: 10px;
+  padding-left: 28px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -36px;
+  top: 8px;
+  height: 13px;
+  width: 13px;
+  border-radius: 50%;
+  background: var(--silver);
+  box-shadow: 0 0 15px rgba(220,228,238,.4);
+}
+
+.timeline-item h3 {
+  color: var(--silver);
+}
+
+.timeline-item p {
+  color: var(--muted);
+}
+
+/* GAME */
+
+.game-section {
+  background: var(--bg2);
+}
+
+.game-box {
+  background: linear-gradient(145deg, #182433, #0D1928);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 18px 45px rgba(0,0,0,.25);
+}
+
+.game-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.game-stat {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.game-stat strong {
+  color: var(--silver);
+}
+
+#gameCanvas {
+  display: block;
+  width: 100%;
+  background: #07111F;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  touch-action: manipulation;
+}
+
+.game-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.game-btn {
+  background: var(--silver);
+  color: var(--bg);
+  border: 1px solid var(--silver);
+  border-radius: 8px;
+  padding: 10px 17px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.game-btn:hover {
+  background: white;
+  transform: translateY(-2px);
+}
+
+.game-btn.secondary {
+  color: var(--text);
+  background: transparent;
+}
+
+.game-help {
+  color: var(--muted);
+  font-size: .85rem;
+  margin-top: 12px;
+}
+
+.face-tools {
+  margin-top: 22px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: rgba(255,255,255,.025);
+}
+
+.face-tools h3 {
+  color: var(--silver);
+  margin-bottom: 5px;
+}
+
+.face-tools p {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+#facePreview {
+  display: none;
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--silver);
+  margin-top: 13px;
+}
+
+.reward-panel {
+  margin-top: 22px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: linear-gradient(140deg, #303B4A, #111E2D);
+}
+
+.reward-panel h3 {
+  color: var(--silver);
+  margin-bottom: 10px;
+}
+
+.reward-panel p {
+  color: var(--muted);
+  margin: 6px 0;
+}
+
+.reward-panel strong {
+  color: white;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 13px;
+}
+
+.badge-unlocked {
+  color: white;
+  border-color: var(--silver);
+  background: rgba(220,228,238,.15);
+}
+
+/* VISION */
+
+.vision-box {
+  padding: 38px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  text-align: center;
+  background: linear-gradient(140deg, #303B4A, #111E2D);
+}
+
+.vision-box h3 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.vision-box p {
+  max-width: 720px;
+  margin: auto;
+  color: var(--muted);
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 18px;
+}
+
+.contact-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.contact-card h3 {
+  color: var(--silver);
+  margin-bottom: 5px;
+}
+
+.contact-card p {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.contact-card a {
+  color: var(--silver);
+}
+
+footer {
+  border-top: 1px solid rgba(220,228,238,.15);
+  padding: 25px 0;
+  text-align: center;
+  color: var(--muted);
+}
+
+footer span {
+  color: var(--silver);
+}
+
+/* ANIMATION */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: .7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:800px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: #101C2B;
+    flex-direction: column;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hero-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 70px 0;
+  }
+
+  .profile-card {
+    max-width: 460px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width:560px) {
+  section {
+    padding: 60px 0;
+  }
+
+  .project-grid,
+  .challenge-grid,
+  .contact-grid,
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    gap: 8px;
+  }
+
+  .stat h3 {
+    font-size: 1.4rem;
+  }
+
+  .game-box {
+    padding: 12px;
+  }
+
+  .vision-box {
+    padding: 24px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+  <div class="container navbar">
+    <a href="#home" class="logo">DIPAK<span>.</span></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#robofest">Robofest</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#game">Game</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div>
+      <p class="eyebrow">ROBOTICS • TECHNOLOGY • INNOVATION</p>
+
+      <h1>
+        Hello, I'm<br>
+        <span>Dipak Prajapati.</span>
+      </h1>
+
+      <p class="hero-description">
+        A student, robotics enthusiast and future engineer.
+        I love exploring technology, building projects and
+        turning creative ideas into real-world solutions.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+        <a href="#about" class="btn btn-outline">About Me</a>
+      </div>
+
+      <div style="margin-top:24px">
+        <span class="tag">Robotics</span>
+        <span class="tag">Electronics</span>
+        <span class="tag">Programming</span>
+        <span class="tag">3D Printing</span>
+      </div>
+    </div>
+
+    <div class="profile-card">
+      <img
+        src="profile.jpg"
+        alt="Dipak Prajapati robotics profile"
+        class="profile-photo"
+      >
+      <div class="profile-caption">
+        DREAM • BUILD • INNOVATE
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="container reveal">
+
+    <h2 class="section-title">About <span>Me</span></h2>
+    <p class="section-subtitle">A little introduction about my journey.</p>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          My name is <strong>Dipak Prajapati</strong>. I am a student
+          passionate about robotics, science, technology and engineering.
+        </p>
+
+        <p>
+          My interest in robotics started during school. Since then,
+          I have been exploring electronics, sensors, motors,
+          programming and mechanical design.
+        </p>
+
+        <p>
+          I enjoy experimenting, building prototypes, solving problems
+          and understanding how machines work.
+        </p>
+
+        <p>
+          My dream is to work on intelligent robots, especially
+          humanoid robots, and eventually build a technology company.
+        </p>
+      </div>
+
+      <div class="card info-card">
+        <h3>Quick Introduction</h3>
+        <p><strong>Name:</strong> Dipak Prajapati</p>
+        <p><strong>Education:</strong> Class 9 Student</p>
+        <p><strong>Interest:</strong> Robotics & AI</p>
+        <p><strong>Learning:</strong> Electronics & Coding</p>
+        <p><strong>Goal:</strong> Robotics Engineer</p>
+        <p><strong>Dream:</strong> Robotics Entrepreneur</p>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <h3>01</h3>
+        <p>Robotics Journey</p>
+      </div>
+      <div class="stat">
+        <h3>∞</h3>
+        <p>Ideas to Explore</p>
+      </div>
+      <div class="stat">
+        <h3>100%</h3>
+        <p>Learning Mindset</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ROBOFEST -->
+
+<section class="robofest" id="robofest">
+  <div class="container reveal">
+
+    <h2 class="section-title">Robofest Gujarat <span>6.0</span></h2>
+    <p class="section-subtitle">My autonomous driving robot project.</p>
+
+    <div class="card featured-card">
+      <p class="eyebrow">COMPETITION PROJECT</p>
+      <h3>Autonomous Driving Bot</h3>
+
+      <p>
+        Our team is developing an autonomous driving robot using
+        Raspberry Pi 4, camera vision, sensors and motor control.
+        The goal is to help the robot understand its surroundings
+        and complete driving challenges independently.
+      </p>
+
+      <span class="tag">Raspberry Pi 4</span>
+      <span class="tag">OpenCV</span>
+      <span class="tag">Computer Vision</span>
+      <span class="tag">Sensors</span>
+      <span class="tag">Autonomous Navigation</span>
+
+      <h3 style="margin-top:25px">Project Challenges</h3>
+
+      <div class="challenge-grid">
+        <div class="challenge"><strong>01.</strong> Autonomous Lane Following</div>
+        <div class="challenge"><strong>02.</strong> Traffic Signal Recognition</div>
+        <div class="challenge"><strong>03.</strong> Dynamic Obstacle Avoidance</div>
+        <div class="challenge"><strong>04.</strong> School Zone Speed Regulation</div>
+        <div class="challenge"><strong>05.</strong> Road Sign Recognition</div>
+        <div class="challenge"><strong>06.</strong> Autonomous Parking</div>
+        <div class="challenge"><strong>07.</strong> Emergency Vehicle Priority</div>
+        <div class="challenge"><strong>08.</strong> Mission Completion</div>
+      </div>
+
+      <h3>My Learning Areas</h3>
+      <p>
+        Sensors, Raspberry Pi connections, wiring, motor systems,
+        mechanical assembly and robot integration.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+  <div class="container reveal">
+
+    <h2 class="section-title">My <span>Projects</span></h2>
+    <p class="section-subtitle">Ideas, experiments and things I have worked on.</p>
+
+    <div class="project-grid">
+
+      <div class="card project-card">
+        <p class="project-number">PROJECT 01</p>
+        <h3>Autonomous Driving Bot</h3>
+        <p>
+          A Raspberry Pi based robot designed to recognize traffic
+          signals, navigate roads and avoid obstacles.
+        </p>
+        <span class="tag">Robotics</span>
+        <span class="tag">Computer Vision</span>
+      </div>
+
+      <div class="card project-card">
+        <p class="project-number">PROJECT 02</p>
+        <h3>HYDROPOT</h3>
+        <p>
+          A project exploring smart plant care and technology
+          for monitoring plant conditions.
+        </p>
+        <span class="tag">Electronics</span>
+        <span class="tag">Innovation</span>
+      </div>
+
+      <div class="card project-card">
+        <p class="project-number">PROJECT 03</p>
+        <h3>HomeBot</h3>
+        <p>
+          Exploring a small humanoid-style robot with movement,
+          camera awareness and object interaction.
+        </p>
+        <span class="tag">Humanoid Robotics</span>
+        <span class="tag">Mechanical Design</span>
+      </div>
+
+      <div class="card project-card">
+        <p class="project-number">PROJECT 04</p>
+        <h3>Virtual Mouse</h3>
+        <p>
+          An OpenCV learning project exploring hand tracking
+          and computer interaction through a camera.
+        </p>
+        <span class="tag">Python</span>
+        <span class="tag">OpenCV</span>
+      </div>
+
+      <div class="card project-card">
+        <p class="project-number">PROJECT 05</p>
+        <h3>Arduino Experiments</h3>
+        <p>
+          Learning circuits using LEDs, sensors, buzzers,
+          LCD displays and motor drivers.
+        </p>
+        <span class="tag">Arduino</span>
+        <span class="tag">Electronics</span>
+      </div>
+
+      <div class="card project-card">
+        <p class="project-number">PROJECT 06</p>
+        <h3>3D Printing & CAD</h3>
+        <p>
+          Exploring 3D modelling, printed components,
+          robot enclosures and mechanical prototypes.
+        </p>
+        <span class="tag">3D Printing</span>
+        <span class="tag">Tinkercad</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+  <div class="container reveal">
+
+    <h2 class="section-title">My <span>Skills & Interests</span></h2>
+    <p class="section-subtitle">Technologies I am learning and exploring.</p>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>⚙ Robotics</h3>
+        <p>Robot building, sensors, motors, mechanical systems and automation.</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>⌘ Programming</h3>
+        <p>Learning Python, Arduino programming and web development.</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>◉ Electronics</h3>
+        <p>Circuits, Raspberry Pi, microcontrollers and electronic components.</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>◈ Computer Vision</h3>
+        <p>Exploring OpenCV, cameras, image processing and object recognition.</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>▣ 3D Design</h3>
+        <p>CAD, 3D modelling, printing and prototype development.</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>✦ Innovation</h3>
+        <p>Creative thinking, problem solving and developing new ideas.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- JOURNEY -->
+
+<section id="journey">
+  <div class="container reveal">
+
+    <h2 class="section-title">My <span>Journey</span></h2>
+    <p class="section-subtitle">Learning today. Building tomorrow.</p>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>First Interest in Robotics</h3>
+        <p>Started exploring robotics and technology during school.</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Electronics & Arduino</h3>
+        <p>Started learning about circuits, sensors, LEDs and motors.</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>3D Design & Prototyping</h3>
+        <p>Explored CAD, 3D printing and making physical components.</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Robofest Gujarat 6.0</h3>
+        <p>Working with a team on an autonomous driving robot project.</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>The Next Chapter</h3>
+        <p>Continuing to learn robotics, AI, programming and engineering.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ROBODINO GAME -->
+
+<section class="game-section" id="game">
+  <div class="container reveal">
+
+    <h2 class="section-title">Robo<span>Dino</span> Challenge</h2>
+    <p class="section-subtitle">
+      Upload your photo, become the robot hero, collect crystals and unlock rewards!
+    </p>
+
+    <div class="game-box">
+
+      <div class="game-top">
+        <span class="game-stat">⚙ ROBO RUNNER</span>
+        <span class="game-stat">Score: <strong id="score">0</strong></span>
+        <span class="game-stat">💎 Coins: <strong id="coins">0</strong></span>
+        <span class="game-stat">Level: <strong id="level">1</strong></span>
+      </div>
+
+      <canvas id="gameCanvas" width="800" height="300">
+        Your browser does not support canvas.
+      </canvas>
+
+      <div class="game-controls">
+        <button class="game-btn" id="startBtn">▶ Start Game</button>
+        <button class="game-btn" id="jumpBtn">↑ Jump</button>
+        <button class="game-btn secondary" id="restartBtn">↻ Restart</button>
+      </div>
+
+      <p class="game-help">
+        SPACE / UP ARROW = Jump | On mobile, tap the game or Jump button.
+        Collect crystals and avoid obstacles!
+      </p>
+
+      <div class="face-tools">
+        <h3>📸 Become the Game Character</h3>
+        <p>
+          Choose a photo from your device. The game will display
+          your photo on the robot's head.
+        </p>
+
+        <div class="game-controls">
+          <label for="faceUpload" class="game-btn">Choose Your Photo</label>
+          <input type="file" id="faceUpload"
+                 accept="image/png,image/jpeg,image/webp" hidden>
+
+          <button class="game-btn secondary" id="removeFaceBtn">
+            Remove Photo
+          </button>
+        </div>
+
+        <img id="facePreview" alt="Selected game character photo">
+        <p id="faceStatus" aria-live="polite">Default robot character selected.</p>
+      </div>
+
+      <div class="reward-panel">
+        <h3>🏆 Your Achievement Center</h3>
+        <p>Best Score: <strong id="best">0</strong></p>
+        <p>Lifetime Coins: <strong id="totalCoins">0</strong></p>
+        <p id="rewardMessage" aria-live="polite">
+          Play the game to unlock rewards!
+        </p>
+        <div class="badges" id="badges"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FUTURE VISION -->
+
+<section id="vision">
+  <div class="container reveal">
+    <div class="vision-box">
+      <p class="eyebrow">MY FUTURE VISION</p>
+      <h3>Building the Future with Robotics.</h3>
+      <p>
+        My dream is to become a robotics engineer, study advanced
+        robotics and artificial intelligence, develop intelligent
+        humanoid robots and eventually build a technology company
+        that creates useful solutions for the world.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+  <div class="container reveal">
+
+    <h2 class="section-title">Let's <span>Connect</span></h2>
+    <p class="section-subtitle">
+      Interested in robotics, technology or building something new?
+    </p>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>GitHub</h3>
+        <p>Explore my code and projects.</p>
+        <a href="https://github.com/dipakprajapati260-creator"
+           target="_blank" rel="noopener noreferrer">Visit My GitHub ↗</a>
+      </div>
+
+      <div class="contact-card">
+        <h3>Email</h3>
+        <p>Add your email address here.</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Interests</h3>
+        <p>Robotics • AI • Electronics • Engineering</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Location</h3>
+        <p>Gujarat, India</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Designed & Built by <span>Dipak Prajapati</span></p>
+    <p>© <span id="year"></span> | DREAM • BUILD • INNOVATE</p>
+  </div>
+</footer>
+
+<script>
+/* NAVIGATION */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+  });
+});
+
+/* SCROLL ANIMATION */
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: .12 });
+
+document.querySelectorAll(".reveal").forEach(el => {
+  observer.observe(el);
+});
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+/* GAME SETUP */
+
+const canvas = document.getElementById("gameCanvas");
+const ctx = canvas.getContext("2d");
+
+const scoreEl = document.getElementById("score");
+const coinsEl = document.getElementById("coins");
+const levelEl = document.getElementById("level");
+const bestEl = document.getElementById("best");
+const totalCoinsEl = document.getElementById("totalCoins");
+const rewardMessage = document.getElementById("rewardMessage");
+const badgesEl = document.getElementById("badges");
+
+const faceUpload = document.getElementById("faceUpload");
+const facePreview = document.getElementById("facePreview");
+const faceStatus = document.getElementById("faceStatus");
+
+const W = canvas.width;
+const H = canvas.height;
+const GROUND = 245;
+
+let running = false;
+let gameOver = false;
+let frame = 0;
+let score = 0;
+let coins = 0;
+let level = 1;
+let speed = 5;
+let animationId = null;
+let lastTime = 0;
+let obstacleTimer = 0;
+let crystalTimer = 0;
+let playerFace = null;
+let faceURL = null;
+let coinsSavedThisRun = false;
+
+function getSavedNumber(key) {
+  try {
+    return Number(localStorage.getItem(key)) || 0;
+  } catch {
+    return 0;
+  }
+}
+
+function saveNumber(key, value) {
+  try {
+    localStorage.setItem(key, String(value));
+  } catch {
+    // Game can still run if browser storage is unavailable.
+  }
+}
+
+let best = getSavedNumber("roboBest");
+let totalCoins = getSavedNumber("roboTotalCoins");
+
+bestEl.textContent = best;
+totalCoinsEl.textContent = totalCoins;
+
+const robot = {
+  x: 75,
+  y: GROUND - 45,
+  width: 38,
+  height: 45,
+  velocity: 0,
+  jumping: false
+};
+
+let obstacles = [];
+let crystals = [];
+
+/* PHOTO UPLOAD */
+
+faceUpload.addEventListener("change", event => {
+  const file = event.target.files[0];
+
+  if (!file) return;
+
+  const allowed = ["image/jpeg", "image/png", "image/webp"];
+
+  if (!allowed.includes(file.type)) {
+    faceStatus.textContent = "Choose a JPG, PNG or WebP image.";
+    faceUpload.value = "";
+    return;
+  }
+
+  if (file.size > 5 * 1024 * 1024) {
+    faceStatus.textContent = "Choose an image smaller than 5 MB.";
+    faceUpload.value = "";
+    return;
+  }
+
+  const url = URL.createObjectURL(file);
+  const image = new Image();
+
+  image.onload = () => {
+    if (faceURL) URL.revokeObjectURL(faceURL);
+
+    faceURL = url;
+    playerFace = image;
+
+    facePreview.src = url;
+    facePreview.style.display = "block";
+
+    faceStatus.textContent = "Photo loaded! You are the game character.";
+    drawScene();
+  };
+
+  image.onerror = () => {
+    URL.revokeObjectURL(url);
+    faceStatus.textContent = "Could not load that image. Try another.";
+  };
+
+  image.src = url;
+});
+
+document.getElementById("removeFaceBtn").addEventListener("click", () => {
+  playerFace = null;
+
+  if (faceURL) {
+    URL.revokeObjectURL(faceURL);
+    faceURL = null;
+  }
+
+  faceUpload.value = "";
+  facePreview.removeAttribute("src");
+  facePreview.style.display = "none";
+  faceStatus.textContent = "Default robot character selected.";
+
+  drawScene();
+});
+
+/* BACKGROUND */
+
+function drawBackground() {
+  const gradient = ctx.createLinearGradient(0, 0, 0, H);
+  gradient.addColorStop(0, "#0D1928");
+  gradient.addColorStop(1, "#07111F");
+
+  ctx.fillStyle = gradient;
+  ctx.fillRect(0, 0, W, H);
+
+  for (let i = 0; i < 32; i++) {
+    const x = (i * 83 + frame * .15) % W;
+    const y = (i * 41) % 180;
+
+    ctx.fillStyle = "#526174";
+    ctx.fillRect(x, y, 2, 2);
+  }
+
+  ctx.strokeStyle = "#DCE4EE";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(0, GROUND);
+  ctx.lineTo(W, GROUND);
+  ctx.stroke();
+
+  ctx.fillStyle = "#526174";
+
+  for (let i = 0; i < 18; i++) {
+    const x = (i * 65 - frame * speed * .5 + W) % W;
+    ctx.fillRect(x, GROUND + 12, 20, 2);
+  }
+}
+
+/* ROBOT CHARACTER */
+
+function drawRobot() {
+  const hx = robot.x - 2;
+  const hy = robot.y - 20;
+  const hw = 42;
+  const hh = 34;
+
+  ctx.fillStyle = "#DCE4EE";
+  ctx.fillRect(robot.x, robot.y, robot.width, robot.height);
+
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fillRect(hx, hy, hw, hh);
+
+  if (playerFace) {
+    ctx.save();
+
+    ctx.beginPath();
+    ctx.roundRect(hx, hy, hw, hh, 7);
+    ctx.clip();
+
+    const ratio = playerFace.width / playerFace.height;
+    let sx = 0, sy = 0;
+    let sw = playerFace.width;
+    let sh = playerFace.height;
+
+    if (ratio > 1) {
+      sw = playerFace.height;
+      sx = (playerFace.width - sw) / 2;
+    } else {
+      sh = playerFace.width;
+      sy = (playerFace.height - sh) / 2;
+    }
+
+    ctx.drawImage(
+      playerFace,
+      sx, sy, sw, sh,
+      hx, hy, hw, hh
+    );
+
+    ctx.restore();
+
+    ctx.strokeStyle = "#DCE4EE";
+    ctx.lineWidth = 3;
+    ctx.strokeRect(hx, hy, hw, hh);
+  } else {
+    ctx.fillStyle = "#07111F";
+    ctx.fillRect(hx + 9, hy + 12, 6, 6);
+    ctx.fillRect(hx + 27, hy + 12, 6, 6);
+  }
+
+  // Antenna
+  ctx.fillStyle = "#8292A8";
+  ctx.fillRect(robot.x + 17, hy - 10, 3, 10);
+  ctx.fillRect(robot.x + 13, hy - 12, 11, 3);
+
+  // Legs
+  ctx.fillStyle = "#8292A8";
+  ctx.fillRect(robot.x + 4, robot.y + 43, 10, 8);
+  ctx.fillRect(robot.x + 25, robot.y + 43, 10, 8);
+}
+
+/* OBSTACLES AND CRYSTALS */
+
+function drawObstacle(o) {
+  ctx.fillStyle = "#8292A8";
+  ctx.fillRect(o.x, o.y, o.width, o.height);
+
+  ctx.fillStyle = "#DCE4EE";
+  ctx.fillRect(o.x + 5, o.y + 7, 5, 5);
+}
+
+function drawCrystal(c) {
+  ctx.save();
+  ctx.translate(c.x, c.y);
+
+  ctx.shadowColor = "#DCE4EE";
+  ctx.shadowBlur = 16;
+  ctx.fillStyle = "#DCE4EE";
+
+  ctx.beginPath();
+  ctx.moveTo(0, -12);
+  ctx.lineTo(10, 0);
+  ctx.lineTo(0, 12);
+  ctx.lineTo(-10, 0);
+  ctx.closePath();
+  ctx.fill();
+
+  ctx.restore();
+}
+
+function touching(a, b, padding = 0) {
+  return (
+    a.x + padding < b.x + b.width &&
+    a.x + a.width - padding > b.x &&
+    a.y + padding < b.y + b.height &&
+    a.y + a.height - padding > b.y
+  );
+}
+
+/* JUMP */
+
+function jump() {
+  if (!running || robot.jumping) return;
+
+  robot.velocity = -12;
+  robot.jumping = true;
+}
+
+/* CREATE GAME OBJECTS */
+
+function createObstacle() {
+  const height = 28 + Math.random() * 25;
+
+  obstacles.push({
+    x: W + 20,
+    y: GROUND - height,
+    width: 22 + Math.random() * 12,
+    height
+  });
+}
+
+function createCrystal() {
+  crystals.push({
+    x: W + 20,
+    y: 155 + Math.random() * 55,
+    width: 20,
+    height: 24,
+    collected: false
+  });
+}
+
+/* REWARDS */
+
+function updateRewards() {
+  const achievements = [
+    { name: "🥉 Beginner", points: 50 },
+    { name: "🥈 Explorer", points: 150 },
+    { name: "🏆 Robo Champion", points: 300 },
+    { name: "💎 Crystal Master", points: 500 }
+  ];
+
+  badgesEl.innerHTML = "";
+
+  achievements.forEach(item => {
+    const badge = document.createElement("span");
+    badge.className = "tag";
+
+    if (best >= item.points) {
+      badge.classList.add("badge-unlocked");
+      badge.textContent = "✓ " + item.name;
+    } else {
+      badge.textContent = "🔒 " + item.name;
+    }
+
+    badgesEl.appendChild(badge);
+  });
+
+  if (best >= 500) {
+    rewardMessage.textContent = "Amazing! Crystal Master unlocked!";
+  } else if (best >= 300) {
+    rewardMessage.textContent = "You are a Robo Champion!";
+  } else if (best >= 150) {
+    rewardMessage.textContent = "Explorer achievement unlocked!";
+  } else if (best >= 50) {
+    rewardMessage.textContent = "Beginner achievement unlocked!";
+  } else {
+    rewardMessage.textContent = "Reach 50 points for your first achievement.";
+  }
+}
+
+/* GAME OVER */
+
+function endGame() {
+  if (!running) return;
+
+  running = false;
+  gameOver = true;
+
+  if (animationId) {
+    cancelAnimationFrame(animationId);
+    animationId = null;
+  }
+
+  if (score > best) {
+    best = score;
+    saveNumber("roboBest", best);
+  }
+
+  if (!coinsSavedThisRun) {
+    totalCoins += coins;
+    saveNumber("roboTotalCoins", totalCoins);
+    coinsSavedThisRun = true;
+  }
+
+  bestEl.textContent = best;
+  totalCoinsEl.textContent = totalCoins;
+  updateRewards();
+
+  ctx.fillStyle = "rgba(7,17,31,.84)";
+  ctx.fillRect(0, 0, W, H);
+
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#FFFFFF";
+  ctx.font = "bold 34px Arial";
+  ctx.fillText("GAME OVER", W / 2, 105);
+
+  ctx.fillStyle = "#DCE4EE";
+  ctx.font = "18px Arial";
+  ctx.fillText("Score: " + score + " | Crystals: " + coins / 10,
+               W / 2, 148);
+
+  ctx.font = "15px Arial";
+  ctx.fillText("Press Restart and play again!", W / 2, 185);
+
+  ctx.textAlign = "left";
+}
+
+/* DRAW STATIC SCENE */
+
+function drawScene() {
+  drawBackground();
+  drawRobot();
+
+  if (!running && !gameOver) {
+    ctx.textAlign = "center";
+    ctx.fillStyle = "#AAB7C8";
+    ctx.font = "16px Arial";
+    ctx.fillText("PRESS START TO PLAY", W / 2, 75);
+    ctx.textAlign = "left";
+  }
+}
+
+/* GAME LOOP */
+
+function update(timestamp = 0) {
+  if (!running) return;
+
+  const delta = lastTime
+    ? Math.min((timestamp - lastTime) / 16.67, 2)
+    : 1;
+
+  lastTime = timestamp;
+  frame++;
+
+  drawBackground();
+
+  // Gravity and jumping
+  robot.velocity += .6 * delta;
+  robot.y += robot.velocity * delta;
+
+  const floor = GROUND - robot.height;
+
+  if (robot.y >= floor) {
+    robot.y = floor;
+    robot.velocity = 0;
+    robot.jumping = false;
+  }
+
+  // Spawn obstacles
+  obstacleTimer += delta;
+
+  if (obstacleTimer > Math.max(48, 90 - level * 3)) {
+    createObstacle();
+    obstacleTimer = 0;
+  }
+
+  // Spawn crystals
+  crystalTimer += delta;
+
+  if (crystalTimer > 105) {
+    createCrystal();
+    crystalTimer = 0;
+  }
+
+  // Move obstacles
+  obstacles.forEach(o => {
+    o.x -= speed * delta;
+    drawObstacle(o);
+
+    if (touching(robot, o, 6)) {
+      endGame();
+    }
+  });
+
+  obstacles = obstacles.filter(o => o.x + o.width > 0);
+
+  if (!running) return;
+
+  // Move and collect crystals
+  crystals.forEach(c => {
+    c.x -= speed * delta;
+    drawCrystal(c);
+
+    if (!c.collected && touching(robot, c)) {
+      c.collected = true;
+      coins += 10;
+      coinsEl.textContent = coins;
+    }
+  });
+
+  crystals = crystals.filter(c => c.x > -30 && !c.collected);
+
+  // Score
+  if (frame % 5 === 0) {
+    score++;
+    scoreEl.textContent = score;
+  }
+
+  // Levels and speed
+  level = Math.floor(score / 100) + 1;
+  speed = Math.min(5 + (level - 1) * .65, 10);
+
+  levelEl.textContent = level;
+
+  drawRobot();
+
+  animationId = requestAnimationFrame(update);
+}
+
+/* RESET AND START */
+
+function resetGame() {
+  running = false;
+  gameOver = false;
+
+  if (animationId) {
+    cancelAnimationFrame(animationId);
+    animationId = null;
+  }
+
+  frame = 0;
+  score = 0;
+  coins = 0;
+  level = 1;
+  speed = 5;
+
+  obstacleTimer = 0;
+  crystalTimer = 0;
+  lastTime = 0;
+  coinsSavedThisRun = false;
+
+  obstacles = [];
+  crystals = [];
+
+  robot.y = GROUND - robot.height;
+  robot.velocity = 0;
+  robot.jumping = false;
+
+  scoreEl.textContent = "0";
+  coinsEl.textContent = "0";
+  levelEl.textContent = "1";
+
+  drawScene();
+}
+
+function startGame() {
+  if (running) return;
+
+  if (gameOver) {
+    resetGame();
+  }
+
+  running = true;
+  lastTime = 0;
+  update();
+}
+
+/* BUTTONS */
+
+document.getElementById("startBtn")
+  .addEventListener("click", startGame);
+
+document.getElementById("jumpBtn")
+  .addEventListener("click", jump);
+
+document.getElementById("restartBtn")
+  .addEventListener("click", resetGame);
+
+/* KEYBOARD */
+
+document.addEventListener("keydown", event => {
+  if (event.code === "Space" || event.code === "ArrowUp") {
+    if (document.activeElement &&
+        document.activeElement.tagName === "INPUT") return;
+
+    event.preventDefault();
+
+    if (!running && !gameOver) {
+      startGame();
+    } else {
+      jump();
+    }
+  }
+});
+
+/* MOBILE TOUCH */
+
+canvas.addEventListener("pointerdown", () => {
+  if (!running && !gameOver) {
+    startGame();
+  } else {
+    jump();
+  }
+});
+
+/* INITIALISE */
+
+resetGame();
+updateRewards();
+
+</script>
+</body>
+</html>
